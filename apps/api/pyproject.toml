@@ -6,10 +6,10 @@ requires-python = ">=3.12"
 dependencies = [
   "azure-identity==1.27.0",
   "azure-storage-blob==12.31.1",
-  "boto3==1.44.7",
+  "boto3==1.44.12",
   "cryptography==50.0.2",
   "fastapi==0.165.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "psycopg[binary]==3.3.9",
   "PyJWT==2.15.1",
   "alembic==1.20.1",
