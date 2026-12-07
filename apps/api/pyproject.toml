@@ -4,19 +4,19 @@ version = "0.0.0"
 description = "Work-CFA_Tokenomics API skeleton (proposed ADR 0004; not a product release)."
 requires-python = ">=3.12"
 dependencies = [
-  "azure-identity==1.27.0",
+  "azure-identity==1.27.1",
   "azure-storage-blob==12.31.1",
-  "boto3==1.44.12",
+  "boto3==1.44.18",
   "cryptography==50.0.2",
-  "fastapi==0.165.0",
+  "fastapi==0.165.1",
   "httpx==0.29.0",
   "psycopg[binary]==3.3.9",
   "PyJWT==2.15.1",
   "alembic==1.20.1",
   "SQLAlchemy==2.1.9",
-  "pydantic-settings==2.16.3",
+  "pydantic-settings==2.16.4",
   "tzdata==2026.6",
-  "uvicorn==0.54.0",
+  "uvicorn==0.55.0",
 ]
 
 [project.optional-dependencies]
